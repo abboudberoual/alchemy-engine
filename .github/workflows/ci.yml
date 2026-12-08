@@ -1,0 +1,27 @@
+name: 41 engine tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Engine tests (no dependencies)
+        run: |
+          python packages/engine/tests/test_optimizer.py
+          python packages/engine/tests/test_schema_v02.py
+      - name: Same tests under pytest; the badge's count must stay true
+        run: |
+          pip install pytest
+          python -m pytest -q packages/engine/tests | tee pytest.out
+          grep -q "^41 passed" pytest.out
+      - name: Example runs
+        run: python examples/pick_card.py

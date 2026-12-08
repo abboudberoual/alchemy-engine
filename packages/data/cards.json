@@ -1,0 +1,95 @@
+{
+  "_meta": {
+    "description": "FICTIONAL SAMPLE. Illustrative cards for the public demo; the production card database is private.",
+    "categories": [
+      "grocery",
+      "gas",
+      "dining",
+      "recurring",
+      "transit",
+      "pharmacy",
+      "travel",
+      "online",
+      "other"
+    ]
+  },
+  "cards": [
+    {
+      "id": "aurora-infinite",
+      "issuer": "Northwind Bank",
+      "name": "Aurora Infinite",
+      "unit": "cashback",
+      "base_rate": 1.0,
+      "annual_fee": 120,
+      "earn_rules": [
+        {
+          "category": "grocery",
+          "rate": 4.0,
+          "cap": {
+            "amount": 25000,
+            "period": "year",
+            "basis": "spend"
+          }
+        },
+        {
+          "category": "recurring",
+          "rate": 4.0,
+          "cap": {
+            "amount": 25000,
+            "period": "year",
+            "basis": "spend"
+          }
+        },
+        {
+          "category": "gas",
+          "rate": 2.0
+        }
+      ],
+      "fx_fee_pct": 2.5
+    },
+    {
+      "id": "boreal-world-elite",
+      "issuer": "Lakeshore Card Co.",
+      "name": "Boreal World Elite",
+      "unit": "points",
+      "point_value_cents": 1.0,
+      "base_rate": 1.0,
+      "annual_fee": 156,
+      "earn_rules": [
+        {
+          "category": "dining",
+          "rate": 5.0,
+          "cap": {
+            "amount": 2500,
+            "period": "month",
+            "basis": "spend"
+          }
+        },
+        {
+          "category": "grocery",
+          "rate": 5.0,
+          "cap": {
+            "amount": 2500,
+            "period": "month",
+            "basis": "spend"
+          }
+        },
+        {
+          "category": "transit",
+          "rate": 2.0
+        }
+      ],
+      "fx_fee_pct": 0.0
+    },
+    {
+      "id": "maple-cashback",
+      "issuer": "Harbour Trust",
+      "name": "Maple Cashback",
+      "unit": "cashback",
+      "base_rate": 1.5,
+      "annual_fee": 0,
+      "earn_rules": [],
+      "fx_fee_pct": 2.5
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "_meta": {
+    "description": "SAMPLE. A dozen illustrative descriptor rules so the tests and examples run; the production merchant dictionary (1,800+ sourced rules) is private.",
+    "mcc_categories": {
+      "_note": "Derived by packages/data/tools/mcc_table.py from the merchants.json rules (exact 4-digit mcc, unanimous category, >=2 rules; each rule carries its sources). Used by retro_analyzer when a statement row has an mcc column. Do not edit by hand.",
+      "codes": {
+        "4899": "recurring",
+        "5411": "grocery",
+        "5541": "gas",
+        "5812": "dining",
+        "5814": "dining",
+        "5912": "pharmacy"
+      }
+    }
+  },
+  "merchants": [
+    {
+      "pattern": "PROVIGO",
+      "merchant": "Provigo",
+      "mcc": "5411",
+      "category": "grocery",
+      "confidence": "sample"
+    },
+    {
+      "pattern": "LOBLAWS",
+      "merchant": "Loblaws",
+      "mcc": "5411",
+      "category": "grocery",
+      "tags": [
+        "loblaw-banners"
+      ],
+      "confidence": "sample"
+    },
+    {
+      "pattern": "NETFLIX",
+      "merchant": "Netflix",
+      "mcc": "4899",
+      "category": "recurring",
+      "confidence": "sample"
+    },
+    {
+      "pattern": "BELL CANADA|BELL MOBILITY",
+      "merchant": "Bell",
+      "mcc": "4899",
+      "category": "recurring",
+      "confidence": "sample"
+    },
+    {
+      "pattern": "PETRO-?CANADA",
+      "merchant": "Petro-Canada",
+      "mcc": "5541",
+      "category": "gas",
+      "confidence": "sample"
+    },
+    {
+      "pattern": "ESSO",
+      "merchant": "Esso",
+      "mcc": "5541",
+      "category": "gas",
+      "confidence": "sample"
+    },
+    {
+      "pattern": "TIM ?HORTONS",
+      "merchant": "Tim Hortons",
+      "mcc": "5814",
+      "category": "dining",
+      "confidence": "sample"
+    },
+    {
+      "pattern": "UBER ?EATS",
+      "merchant": "Uber Eats",
+      "mcc": "5814",
+      "category": "dining",
+      "confidence": "sample"
+    },
+    {
+      "pattern": "SHOPPERS DRUG MART",
+      "merchant": "Shoppers Drug Mart",
+      "mcc": "5912",
+      "category": "pharmacy",
+      "confidence": "sample"
+    },
+    {
+      "pattern": "PHARMAPRIX",
+      "merchant": "Pharmaprix",
+      "mcc": "5912",
+      "category": "pharmacy",
+      "confidence": "sample"
+    },
+    {
+      "pattern": "WAL-?MART",
+      "merchant": "Walmart",
+      "mcc": "5310",
+      "category": "other",
+      "confidence": "sample"
+    },
+    {
+      "pattern": "THE KEG",
+      "merchant": "The Keg",
+      "mcc": "5812",
+      "category": "dining",
+      "confidence": "sample"
+    },
+    {
+      "pattern": "BOSTON PIZZA",
+      "merchant": "Boston Pizza",
+      "mcc": "5812",
+      "category": "dining",
+      "confidence": "sample"
+    }
+  ]
+}
