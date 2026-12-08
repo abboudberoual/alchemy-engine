@@ -26,4 +26,5 @@ purchases = [
 
 for label, txn in purchases:
     best = wallet.best(txn)
-    print(f"{label:<26} ${txn.amount:>7.2f}  ->  {names[best.card_id]:<34} {"earns" if best.value >= 0 else "costs"} ${abs(best.value):.2f}")
+    verb = "earns" if best.value >= 0 else "costs"
+    print(f"{label:<26} ${txn.amount:>7.2f}  ->  {names[best.card_id]:<34} {verb} ${abs(best.value):.2f}")
